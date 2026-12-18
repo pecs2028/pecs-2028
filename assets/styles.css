@@ -35,3 +35,7 @@
 #programme .card {
   color: var(--ink);
 }
+/* Fondo y colores de la sección La Paz */
+#la-paz {
+  background: var(--cream);
+}
