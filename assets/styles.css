@@ -17,3 +17,21 @@
 @media(max-width:1100px){nav{gap:12px;font-size:11px}.header-inner{gap:12px}}
 @media(max-width:950px){.menu-toggle{display:block;background:transparent;border:1px solid var(--line);border-radius:4px;padding:10px 14px;font-size:13px;min-height:44px}nav{display:none;position:absolute;left:0;right:0;top:70px;background:white;padding:16px 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;max-height:calc(100vh - 70px);overflow:auto;font-size:14px}nav.open{display:flex}nav a{display:block;padding:10px 0}.language{border:0;padding-left:0}.header-inner{min-height:70px}}
 @media(max-width:800px){.news-board{grid-template-columns:1fr}.news-item+ .news-item{border-left:0;border-top:1px solid var(--line)}.news-heading{display:block}.news-state{display:inline-block;margin-bottom:24px}.section-banner{padding:18px 20px;gap:16px}.banner-number{font-size:32px}}
+/* Fondo y colores de la sección Programme */
+#programme {
+  background: var(--ink);
+  color: white;
+}
+
+#programme .eyebrow {
+  color: #8bd1cf;
+}
+
+#programme .section-intro {
+  color: #c1d3d8;
+}
+
+/* Conserva el texto oscuro dentro de las tarjetas blancas */
+#programme .card {
+  color: var(--ink);
+}
